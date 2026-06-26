@@ -1,0 +1,6 @@
+{
+  "name": "2.5D Sprite RPG Game",
+  "description": "A 2.5D adventure game built with React Three Fiber, featuring an 8-way directional 2D sprite character facing the camera on a textured ground plane, complete with idle, walk, attack, and dance animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
